@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" role="img" aria-label="Alive Maps: a walking route that detours through a park, compared with the direct route">
+  <rect width="240" height="160" rx="10" fill="#fffef8"/>
+  <!-- side panel -->
+  <rect x="0" y="0" width="78" height="160" rx="10" fill="#f8f7ef"/>
+  <rect x="68" y="0" width="10" height="160" fill="#f8f7ef"/>
+  <text x="10" y="20" font-family="Arial,sans-serif" font-size="10" font-weight="bold" fill="#263d32">alive maps<tspan fill="#e07a3f">.</tspan></text>
+  <rect x="10" y="32" width="58" height="12" rx="6" fill="#fffef9" stroke="#e5e9dc"/>
+  <circle cx="17" cy="38" r="2.5" fill="#263d32"/>
+  <rect x="23" y="36.5" width="34" height="3" rx="1.5" fill="#c9cfc1"/>
+  <rect x="10" y="48" width="58" height="12" rx="6" fill="#fffef9" stroke="#e5e9dc"/>
+  <circle cx="17" cy="54" r="2.5" fill="#e07a3f"/>
+  <rect x="23" y="52.5" width="28" height="3" rx="1.5" fill="#c9cfc1"/>
+  <rect x="10" y="68" width="22" height="9" rx="4.5" fill="#263d32"/>
+  <rect x="35" y="68" width="16" height="9" rx="4.5" fill="#eaf0e1"/>
+  <rect x="54" y="68" width="14" height="9" rx="4.5" fill="#eaf0e1"/>
+  <rect x="10" y="88" width="58" height="3" rx="1.5" fill="#e5e9dc"/>
+  <rect x="10" y="88" width="22" height="3" rx="1.5" fill="#5d9b5a"/>
+  <circle cx="32" cy="89.5" r="4" fill="#fffef9" stroke="#263d32" stroke-width="1.5"/>
+  <rect x="10" y="102" width="58" height="22" rx="5" fill="#eaf0e1" stroke="#5d9b5a"/>
+  <rect x="15" y="108" width="30" height="3" rx="1.5" fill="#263d32"/>
+  <rect x="15" y="115" width="20" height="3" rx="1.5" fill="#8fa594"/>
+  <rect x="10" y="128" width="58" height="16" rx="5" fill="#fffef9" stroke="#e5e9dc"/>
+  <rect x="15" y="134.5" width="24" height="3" rx="1.5" fill="#8fa594"/>
+  <!-- map -->
+  <rect x="84" y="6" width="150" height="148" rx="7" fill="#eeeee5"/>
+  <path d="M84 128 C120 120 150 140 190 132 S226 124 234 126 V147 a7 7 0 0 1 -7 7 H91 a7 7 0 0 1 -7 -7 Z" fill="#cfe3ea"/>
+  <path d="M138 34 h46 a6 6 0 0 1 6 6 v38 a6 6 0 0 1 -6 6 h-46 a6 6 0 0 1 -6 -6 v-38 a6 6 0 0 1 6 -6 Z" fill="#cfe2bd"/>
+  <circle cx="150" cy="48" r="4" fill="#9cc58a"/>
+  <circle cx="171" cy="44" r="5" fill="#9cc58a"/>
+  <circle cx="161" cy="70" r="4.5" fill="#9cc58a"/>
+  <circle cx="179" cy="66" r="3.5" fill="#9cc58a"/>
+  <g stroke="#fffef9" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M84 104 H234"/>
+    <path d="M84 24 H234"/>
+    <path d="M114 6 V154"/>
+    <path d="M206 6 V130"/>
+  </g>
+  <!-- direct route -->
+  <path d="M114 112 V104 H206 V96" fill="none" stroke="#8fa594" stroke-width="2.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <!-- scenic route through the park -->
+  <path d="M114 112 V92 C114 80 126 76 140 74 C154 72 162 60 176 58 C194 56 206 66 206 80 V96" fill="none" stroke="#3f7d46" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="114" cy="112" r="5.5" fill="#263d32" stroke="#fffef9" stroke-width="2"/>
+  <circle cx="206" cy="96" r="5.5" fill="#e07a3f" stroke="#fffef9" stroke-width="2"/>
+  <!-- route note -->
+  <rect x="120" y="12" width="62" height="16" rx="8" fill="#fffef9" stroke="#e5e9dc"/>
+  <circle cx="129" cy="20" r="2.5" fill="#5d9b5a"/>
+  <text x="135" y="23" font-family="Arial,sans-serif" font-size="7" fill="#263d32">+6 min, greener</text>
+</svg>
